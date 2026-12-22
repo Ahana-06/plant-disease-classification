@@ -15,7 +15,15 @@ Classifies tomato leaf images as healthy, early blight or late blight.
 - Validation accuracy: 100%
 
 ## Demo
-The model is demonstrated directly through Roboflow.
+The model is demonstrated through Roboflow and a Streamlit frontend (`app.py`).
+
+### Run the frontend
+1. `pip install streamlit inference-sdk pillow` (Python 3.11 or newer)
+2. `streamlit run app.py`
+3. Enter a Roboflow private API key and upload a tomato leaf image.
+
+### Frontend
+![Frontend](frontend.png)
 
 ### Healthy
 ![Healthy](healthy.png)
