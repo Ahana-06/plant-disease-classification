@@ -16,6 +16,7 @@ Classifies tomato leaf images as healthy, early blight or late blight.
 
 ## Demo
 The model is demonstrated through Roboflow and a Streamlit frontend (`app.py`).
+
 **Live app:** https://plant-disease-classification-eqrjjmamrlpyp5xgssatdx.streamlit.app
 
 ### Run the frontend
