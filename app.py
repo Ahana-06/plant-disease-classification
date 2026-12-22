@@ -5,7 +5,12 @@ from inference_sdk import InferenceHTTPClient
 MODEL_ID = "plant-disease-classification-jlnyd/plant-disease-classification-sgryw-1-vit_small_patch16_dinov3.lvd1689m-t1"
 
 st.title("Tomato Leaf Disease Classifier")
-api_key = st.text_input("Roboflow API key", type="password")
+
+try:
+    api_key = st.secrets["ROBOFLOW_API_KEY"]
+except Exception:
+    api_key = st.text_input("Roboflow API key", type="password")
+
 file = st.file_uploader("Upload a tomato leaf image", type=["jpg", "jpeg", "png"])
 
 if file and api_key:
